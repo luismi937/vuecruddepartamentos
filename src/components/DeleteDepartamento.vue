@@ -5,7 +5,7 @@
 </template>
 <script>
 export default{
-     name="DeleteDepartamento"
+     name="DeleteDepartamento",
 }
 </script>
 <style>
