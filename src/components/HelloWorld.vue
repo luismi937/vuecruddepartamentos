@@ -1,4 +1,7 @@
 <template>
+  <!-- HelloWorld.vue - componente de ejemplo generado por vue-cli
+       Mantiene contenido de ejemplo; puedes eliminarlo o usarlo como referencia.
+  -->
   <div class="hello">
     <h1>{{ msg }}</h1>
     <p>
@@ -34,6 +37,7 @@
 export default {
   name: 'HelloWorld',
   props: {
+    // `msg` se pasa desde el componente padre y se renderiza arriba
     msg: String
   }
 }

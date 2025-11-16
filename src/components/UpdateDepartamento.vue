@@ -21,15 +21,19 @@ const service = new ServiceDepartamentos()
 export default {
     name:"UpdateDepartamento",
     methods:{
-        updateDepartamento(){
-            service.updateDepartamento(this.departamento).then(() =>{
-                console.log("updated")
-                this.$router.push("/details" +this.departamento.numero+
-                    "/" +this.departamento.nombre+ 
-                    "/"+this.departamento.localidad
-                )
-            })
-        }
+            updateDepartamento(){
+                // Llamada al servicio para actualizar el departamento
+                service.updateDepartamento(this.departamento).then(() =>{
+                    console.log("updated")
+                    // Redirigimos a la vista de detalles. Asegurarse de incluir
+                    // las barras '/' entre segmentos de la ruta.
+                    this.$router.push(
+                        "/details/" + this.departamento.numero +
+                        "/" + this.departamento.nombre + 
+                        "/" + this.departamento.localidad
+                    )
+                })
+            }
     },
     mounted(){
         let id = this.$route.params.id;

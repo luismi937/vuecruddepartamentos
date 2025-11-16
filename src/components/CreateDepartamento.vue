@@ -1,5 +1,10 @@
 <template>
   <div>
+    <!-- CreateDepartamento.vue
+         Componente para crear un nuevo departamento.
+         - El formulario enlaza sus campos con `departamento` mediante v-model.
+         - Al enviar se llama a insertDepartamento() que usa el servicio.
+    -->
     <h3>Create</h3>
 
     <form v-on:submit.prevent="insertDepartamento()">
@@ -35,8 +40,11 @@ export default {
   name: "CreateDepartamento",
 
   methods: {
+    // Inserta el departamento usando el servicio y redirige a la lista
     insertDepartamento() {
       service.insertDepartamento(this.departamento).then((result) => {
+        // Mensaje simple para indicar el resultado; en producción podrías
+        // mostrar notificaciones más amigables o validar errores.
         this.mensaje = "Insertado!! " + result;
 
         this.$router.push("/");
@@ -45,6 +53,7 @@ export default {
   },
   data() {
     return {
+      // Estructura del departamento usada en el formulario
       departamento: {
         numero: 0,
 

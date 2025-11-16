@@ -1,5 +1,11 @@
 <template>
   <div>
+    <!--
+      DepartamentosComponent.vue
+      - Muestra la lista de departamentos obtenida desde el servicio.
+      - Usa v-for para renderizar cada fila. La propiedad `status` indica
+        si los datos ya se han cargado.
+    -->
     <h1>Departamentos</h1>
 
     <img v-if="status == false" />
@@ -16,7 +22,8 @@
       </thead>
 
       <tbody>
-        <tr v-for="dept in departamentos" :key="dept">
+        <tr v-for="dept in departamentos" :key="dept.numero">
+          <!-- Usamos dept.numero como key para que Vue pueda seguir mejor cada fila -->
           <td>{{ dept.numero }}</td>
 
           <td>{{ dept.nombre }}</td>

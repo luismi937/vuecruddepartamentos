@@ -5,7 +5,11 @@
 </template>
 <script>
 export default{
-     name="DeleteDepartamento",
+    // DeleteDepartamento.vue
+    // Componente destinado a la vista de eliminación de un departamento.
+    // Actualmente solo muestra un título; puedes ampliar este componente
+    // para mostrar confirmaciones y llamar al servicio de eliminación.
+    name: "DeleteDepartamento",
 }
 </script>
 <style>

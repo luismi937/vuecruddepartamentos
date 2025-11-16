@@ -1,5 +1,10 @@
 <template>
   <div>
+    <!-- MenuComponent.vue
+         Barra de navegación principal de la aplicación.
+         - `navItems` define las rutas principales mostradas en la barra.
+         - Puedes añadir más enlaces añadiendo objetos al array navItems.
+    -->
     <nav class="navbar navbar-expand-lg navbar-light bg-light shadow-sm mb-4">
       <div class="container-fluid">
         <router-link class="navbar-brand fw-bold text-gradient" to="/departamentos">
@@ -53,14 +58,16 @@
 
 <script>
 export default {
-  name: "MenuComponent",
+    name: "MenuComponent",
   data() {
     return {
+      // Elementos del menú principal (nombre y ruta)
       navItems: [
         { name: "Home", path: "/" },
-        {name: "Create", path:"/create"},
-        {name: "Update", path:"/update"}
+        { name: "Create", path: "/create" },
+        { name: "Update", path: "/update" }
       ],
+      // Lista de oficios usada en el dropdown (vacía por defecto)
       oficios: [],
     };
   },
